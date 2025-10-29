@@ -18,4 +18,9 @@ The dataset consists of two main parts: a training set and a testing set. The tr
 
 5. **Prediction**: Utilize the trained model to predict labels for the testing dataset.
 
-6. **Submission**: Prepare a CSV file containing the predicted labels for the testing dataset and submit it for final evaluation.
+6. **Submission**: Prepare a CSV file containing the predicted labels for the testing dataset and submit it for final evaluation. 
+
+## Project owner
+
+Name : *Daniel Ndamukunda*
+Email : vidacarpeta@gmail.com
